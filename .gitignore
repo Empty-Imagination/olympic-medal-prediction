@@ -1,0 +1,56 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets and local config
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# Raw / oversized data (not distributed with this repo)
+summerOly_athletes.csv
+figure_data/
+figure_data.zip
+2025_Problem_C_Data.zip
+*.zip
+
+# Scratch and intermediates
+111.xlsx
+中国和美国女排还有体操队.xlsx
+按年份来的国家_new.xlsx
+副本国家的而金银铜奖牌数_new.xlsx
+运动员的奖牌统计.csv
+运动员的奖牌统计.xlsx
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Build / test artefacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
